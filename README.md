@@ -23,20 +23,6 @@ A full-stack event planning website based on the supplied Curated 4U frontend.
 - Python 3.9 or newer
 - Internet connection for the first installation of Flask (and for externally hosted Google Fonts/Unsplash images)
 
-## Run on Windows
-
-1. Extract `CURATED4U_Event_Management_System.zip`.
-2. Open the extracted folder.
-3. Double-click `run.bat` (or open Command Prompt in this folder and run `run.bat`).
-4. Wait for Flask to install and start.
-5. Open **http://127.0.0.1:5000** in your browser.
-
-## Run on macOS / Linux
-
-1. Extract the ZIP and open a terminal in the extracted folder.
-2. Run `chmod +x run.sh` once.
-3. Run `./run.sh`.
-4. Open **http://127.0.0.1:5000**.
 
 ## Admin dashboard
 
